@@ -275,8 +275,8 @@ _[Approved materials list — what's safe to cut on the CNC, thicknesses support
 | | | |
 
 !!! warning "Prohibited materials"
-    _[List anything never allowed — e.g. PVC, unknown/reclaimed material without ID, etc.]_
-
+    ABS is not recommended. It requires perfectly sharp tools and speeds and feeds as well as coolant. The dangers are not the same as on the laser cutter, it is not creating toxic fumes, but without a perfect setup it can damage the machine so milling ABS is not allowed on these machines
+    
 ## Tool Settings
 
 _[Reference table for bits, speeds, and feeds by material. Fill in once tested settings exist.]_
